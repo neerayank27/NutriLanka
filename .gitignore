@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables (SENSITIVE)
+.env
+*.env.local
+
+# Build folders
+dist/
+build/
+out/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
